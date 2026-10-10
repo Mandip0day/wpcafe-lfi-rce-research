@@ -1,0 +1,3 @@
+wp19 3.0.19 Sink B (wpc-location-menu) | sink_widget=wpc-location-menu | stage1_file=yes | marker=WPCAFE-RCE-Linux cae8828ea1b5 6.8.0-124-generic #124-Ubuntu SMP PREEMPT_DYNAMIC Tue May 26 13:00:45 UTC 2026 x86_64-www-data | exec_user=www-data | VERDICT=FIRED
+wp19 3.0.19 Sink C (wpc-menu-tab) | sink_widget=wpc-menu-tab | stage1_file=yes | marker=WPCAFE-RCE-Linux cae8828ea1b5 6.8.0-124-generic #124-Ubuntu SMP PREEMPT_DYNAMIC Tue May 26 13:00:45 UTC 2026 x86_64-www-data | exec_user=www-data | VERDICT=FIRED
+wp18 3.0.18 Sink A (wpc-menu) | sink_widget=wpc-menu | stage1_file=yes | marker=WPCAFE-RCE-Linux 5f34652632b5 6.8.0-124-generic #124-Ubuntu SMP PREEMPT_DYNAMIC Tue May 26 13:00:45 UTC 2026 x86_64-www-data | exec_user=www-data | VERDICT=FIRED

@@ -1,0 +1,58 @@
+name: wpcafe-lfi
+
+services:
+  db:
+    image: mariadb:10.11
+    environment:
+      MARIADB_ROOT_PASSWORD: rootpw
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./initdb:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "healthcheck.sh --connect --innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  wp18:
+    image: wpcafe-lab-wp:local
+    build:
+      context: .
+    container_name: wp18
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      WORDPRESS_DB_HOST: db:3306
+      WORDPRESS_DB_NAME: wp18
+      WORDPRESS_DB_USER: wp
+      WORDPRESS_DB_PASSWORD: wppw
+    ports:
+      - "127.0.0.1:8018:80"
+    volumes:
+      - wp18_html:/var/www/html
+      - ../wp-cafe-3.0.18:/var/www/html/wp-content/plugins/wp-cafe:ro
+
+  wp19:
+    image: wpcafe-lab-wp:local
+    build:
+      context: .
+    container_name: wp19
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      WORDPRESS_DB_HOST: db:3306
+      WORDPRESS_DB_NAME: wp19
+      WORDPRESS_DB_USER: wp
+      WORDPRESS_DB_PASSWORD: wppw
+    ports:
+      - "127.0.0.1:8019:80"
+    volumes:
+      - wp19_html:/var/www/html
+      - ../wp-cafe-3.0.19:/var/www/html/wp-content/plugins/wp-cafe:ro
+
+volumes:
+  db_data:
+  wp18_html:
+  wp19_html:
