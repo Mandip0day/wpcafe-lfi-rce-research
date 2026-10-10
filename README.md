@@ -44,9 +44,9 @@ patch is bypassed through the plugin**.
 
 | Sink | Widget | Setting | Include site | 3.0.19 status |
 |---|---|---|---|---|
-| **A** | `wpc-menu` | `food_menu_style` | `core/shortcodes/views/food-menu/food-list.php:63` | ✅ **Patched** — strict `in_array()` allow-list (lines 49–50) |
-| **B** | `wpc-location-menu` | `food_menu_style` | `core/shortcodes/views/food-menu/location-menu.php:28` | ❌ **Unpatched** — file byte-identical to 3.0.18 |
-| **C** | `wpc-menu-tab` / `wpc-food-location` | `food_tab_menu_style` | `core/shortcodes/template-functions.php` (3.0.18 `:513`, 3.0.19 `:857`) | ❌ **Unpatched** — no allow-list in the tab render path |
+| **A** | `wpc-menu` | `food_menu_style` | `core/shortcodes/views/food-menu/food-list.php:63` |  **Patched** — strict `in_array()` allow-list (lines 49–50) |
+| **B** | `wpc-location-menu` | `food_menu_style` | `core/shortcodes/views/food-menu/location-menu.php:28` |  **Unpatched** — file byte-identical to 3.0.18 |
+| **C** | `wpc-menu-tab` / `wpc-food-location` | `food_tab_menu_style` | `core/shortcodes/template-functions.php` (3.0.18 `:513`, 3.0.19 `:857`) |  **Unpatched** — no allow-list in the tab render path |
 
 The 3.0.19 allow-list exists only in `food-list.php`; Sinks B and C still pass an
 attacker-controlled value into:
