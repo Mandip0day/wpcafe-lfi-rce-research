@@ -166,9 +166,8 @@ cd wpcafe-lab
 | **Oct 11, 2026** | Discovery and lab confirmation (LFI on Sinks B/C; LFI→RCE on WordPress 7.1.3) |
 | **Oct 11, 2026** | Vendor **Arraytics** notified |
 | **Oct 11, 2026** | CVE request submitted to **Wordfence** |
-| *Pending* | Vendor patch |
-| *Pending* | CVE assigned |
-| *Pending* | Public disclosure |
+| *October 15, 2026* | Vendor patch |
+
 
 ## 7. Remediation
 
@@ -191,4 +190,4 @@ against systems you are not explicitly authorized to test.
 ---
 
 **Researcher:** Mandip Guragai · **Discovery:** October 11, 2026 · **Status:**
-REPORTED · AWAITING PATCH · PRIVATE
+REPORTED · AWAITING PATCH · 
