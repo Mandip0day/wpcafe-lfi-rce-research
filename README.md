@@ -20,7 +20,7 @@
 | **Severity** | **Critical — CVSS 9.4** |
 | **Status** | Reported · Awaiting vendor patch · Private disclosure |
 
-> **This repository is private and contains security research only.** All testing
+> **This repository is  contains security research only.** All testing
 > was performed in an isolated local lab bound to `127.0.0.1`. No production
 > systems were accessed. Payloads are bounded to passive markers; no webshell,
 > reverse shell, or persistence is included.
